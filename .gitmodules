@@ -16,3 +16,6 @@
 [submodule "games/rs-typing-trainer"]
 	path = games/rs-typing-trainer
 	url = https://github.com/akitenkrad/rs-typing-trainer.git
+[submodule "games/rs-dots-and-boxes"]
+	path = games/rs-dots-and-boxes
+	url = https://github.com/akitenkrad/rs-dots-and-boxes.git

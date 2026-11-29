@@ -49,3 +49,11 @@ title_ja = "タイピング練習"
 summary = "Train touch typing with an on-screen keyboard (Dvorak, Colemak and more): word, romaji, sentence and adaptive drills, a fixed benchmark, keystroke analysis, and session replay."
 summary_ja = "打鍵と連動するキーボード表示（Dvorak・Colemak ほか）で，英単語・ローマ字・短文・弱点の重点練習ができるタイピング練習．固定のベンチマーク，打鍵の傾向分析，記録のリプレイにも対応．"
 tags = ["typing", "training", "ratatui", "tui"]
+
+[[games]]
+key = "rs-dots-and-boxes"
+title = "Dots and Boxes"
+title_ja = "点と箱"
+summary = "Play Dots and Boxes on boards from 2 x 2 to 5 x 5 against a CPU, with exact values for boards up to 3 x 3, chains and the long chain rule in the evaluation panel, and replay recorded games."
+summary_ja = "2 × 2〜5 × 5 の盤で CPU と対戦する点と箱．3 × 3 までの盤は全解析した値を出し，評価パネルで鎖と長い鎖の規則を見られる．棋譜のリプレイにも対応．"
+tags = ["strategy", "combinatorial-game", "alpha-beta", "ratatui", "tui"]
