@@ -19,3 +19,6 @@
 [submodule "games/rs-dots-and-boxes"]
 	path = games/rs-dots-and-boxes
 	url = https://github.com/akitenkrad/rs-dots-and-boxes.git
+[submodule "games/rs-kuhn-poker"]
+	path = games/rs-kuhn-poker
+	url = https://github.com/akitenkrad/rs-kuhn-poker.git

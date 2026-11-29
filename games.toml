@@ -57,3 +57,11 @@ title_ja = "点と箱"
 summary = "Play Dots and Boxes on boards from 2 x 2 to 5 x 5 against a CPU, with exact values for boards up to 3 x 3, chains and the long chain rule in the evaluation panel, and replay recorded games."
 summary_ja = "2 × 2〜5 × 5 の盤で CPU と対戦する点と箱．3 × 3 までの盤は全解析した値を出し，評価パネルで鎖と長い鎖の規則を見られる．棋譜のリプレイにも対応．"
 tags = ["strategy", "combinatorial-game", "alpha-beta", "ratatui", "tui"]
+
+[[games]]
+key = "rs-kuhn-poker"
+title = "Kuhn Poker"
+title_ja = "Kuhn ポーカー"
+summary = "Play sessions of Kuhn poker against an honest, a CFR-trained or an equilibrium CPU, see the opponent's card odds and every action's value, run CFR yourself, and review the decision loss from deviations after each session."
+summary_ja = "正直・CFR で学習途中・均衡の 3 種の CPU と対戦する Kuhn ポーカー．相手の札の確率と各行動の価値を表示し，CFR を自分で走らせられる．セッションの後に均衡からのずれによる判断の損失を振り返れる．"
+tags = ["imperfect-information", "game-theory", "cfr", "ratatui", "tui"]
